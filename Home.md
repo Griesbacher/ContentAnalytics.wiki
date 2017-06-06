@@ -25,7 +25,7 @@ Allgemeines
 * Bei keinem Ergebnis muss "I can't tell" gesetzt werden
 * Hirachische Klassifikation
 
-## [KNN](https://github.com/Griesbacher/ContentAnalytics/wiki/KNN)
+## [[KNN]]
 * Distanzfunktion mittesls Mittelwert und Gew. Mittelwert
 * Ergebnis Trainingsdaten: RMSE: ~0.18
 
@@ -33,7 +33,11 @@ Allgemeines
 * Positiver / negativer Termvector je Klasse
 * Klassen werden als binär betrachtet
 
-## SVM / Ridge Regression / gradient boosting machine
+## [[SVM]]
+* jeweils eine Support Vector Machine pro Klasse
+* zunächst mit Beispieldaten trainieren
+
+## Ridge Regression / gradient boosting machine
 
 
 # Bewertungsverfahren
