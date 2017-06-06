@@ -24,7 +24,7 @@ Allgemeines
 * Bei keinem Ergebnis muss "I can't tell" gesetzt werden
 * Hirachische Klassifikation
 
-## KNN
+## [KNN](https://github.com/Griesbacher/ContentAnalytics/wiki/KNN)
 * Distanzfunktion mittesls Mittelwert und Gew. Mittelwert
 * Ergebnis Trainingsdaten: RMSE: ~0.18
 
