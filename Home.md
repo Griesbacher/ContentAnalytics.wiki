@@ -8,6 +8,7 @@
     * Doppelte Buchstaben entfernen
     * Autocorrection
     * Alternativer Tokenizer: http://www.nltk.org/api/nltk.tokenize.html#module-nltk.tokenize.casual
+    * "Unbrauchbare" Tweets ausfiltern
 
 ## Features
 * Umgesetzt
