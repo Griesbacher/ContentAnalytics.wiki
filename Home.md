@@ -36,6 +36,7 @@ Allgemeines
 ## [[SVM]]
 * jeweils eine Support Vector Machine pro Klasse
 * zunächst mit Beispieldaten trainieren
+* funktioniert am besten für die K-Klassen
 
 ## Ridge Regression / gradient boosting machine
 
