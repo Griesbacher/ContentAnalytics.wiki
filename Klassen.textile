@@ -1,3 +1,5 @@
+Die Trainingsdaten sind mit den folgenden Klassen gelabelt. Für jede Klasse wird dabei ein Wert zwischen 0 und 1 angegeben. Die Klassen sind also nicht binär. Auch kann ein Datensatz innerhalb der Oberklassen mehrere Klassen gleichzeitig enthalten, z.B. "s1=0.1,s2=0.1,s3=0.8".
+
 s = sentiment
 w = when
 k = kind
