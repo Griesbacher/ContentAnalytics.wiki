@@ -6,6 +6,7 @@ Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html)
 * Statt nur binär anzugeben, ob die Klasse enthalten ist, könnte auch eine Wahrscheinlichtkeit angegeben werden. Die scykit-learn Implementierung unterstützt das im Prinzip; Wird dann aber tierisch langsam
 * Es wird eine SVM für jede Klasse angelegt. Das funktioniert für die K-Klassen gut, für S und W aber nicht. Jeweils nur einen Klassifikator für S und für W zu haben, könnte die Ergebnisse erheblich verbessern
 * Bisher wurde noch nicht mit den vorverarbeiteten Daten getestet. Lemmatizing, Autokorrektur etc. werden sich wahrscheinlich positiv auf das Ergebnis auswirken
+* Braucht im Moment *unglaublich viel RAM*. Vielleicht kan man das ändern
 
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt einen kleinen Vorteil.
