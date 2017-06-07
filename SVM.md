@@ -9,40 +9,20 @@ Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html)
 * Braucht im Moment *unglaublich viel RAM*. Vielleicht kan man das ändern
 
 ## Ergebnisse
-Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt einen kleinen Vorteil.
+Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
 
-* --- index_60k_filtered_svm_1000.csv --- with 1000 training tweets and without normalizing the classes
-    * Overall      RMSE: 0.237392
-    * K(kind)      RMSE: 0.154598
-    * S(sentiment) RMSE: 0.347026
-    * W(when)      RMSE: 0.312999
+Ergebnis ohne Normalisierung der Klassen:
 
-* --- index_60k_filtered_svm_1000_normcls.csv --- with 1000 training tweets and normalizing the classes
-    * Overall      RMSE: 0.234081
-    * K(kind)      RMSE: 0.154598
-    * S(sentiment) RMSE: 0.336055 <- slight improvement caused by class normalization
-    * W(when)      RMSE: 0.312999
+| # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
+|----------|-------------|----------|-----------|----------|
+| 1000     | 0.237392    | 0.154598 | 0.347026  | 0.312999 |
 
-* --- index_60k_filtered_svm_2000_normcls.csv --- with 2000 training tweets and normalizing the classes
-    * Overall      RMSE: 0.230057 <- overall improvement
-    * K(kind)      RMSE: 0.151032
-    * S(sentiment) RMSE: 0.324437
-    * W(when)      RMSE: 0.316928 <- this however got worse!
+Ergebnisse mit Normalisierung der Klassen:
 
-* --- index_60k_filtered_svm_5000_normcls.csv --- with 5000 training tweets and normalizing the classes
-    * Overall      RMSE: 0.224530
-    * K(kind)      RMSE: 0.146955 <- still improvement! This seems to work well!
-    * S(sentiment) RMSE: 0.314136
-    * W(when)      RMSE: 0.313282 <- at least not worse...
-
-* --- index_60k_filtered_svm_10000_normcls.csv --- with 10000 training tweets and normalizing the classes
-    * Overall      RMSE: 0.221429
-    * K(kind)      RMSE: 0.145574
-    * S(sentiment) RMSE: 0.306823
-    * W(when)      RMSE: 0.311512
-
-* --- index_60k_filtered_svm_20000_normcls.csv --- with 20000 training tweets and normalizing the classes
-    * Overall      RMSE: 0.217452
-    * K(kind)      RMSE: 0.144079
-    * S(sentiment) RMSE: 0.299260
-    * W(when)      RMSE: 0.306466
+| # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
+|----------|-------------|----------|-----------|----------|
+| 1000     | 0.234081    | 0.154598 | 0.336055  | 0.312999 |
+| 2000     | 0.230057    | 0.151032 | 0.324437  | 0.316928 |
+| 5000     | 0.224530    | 0.146955 | 0.314136  | 0.313282 |
+| 10000    | 0.221429    | 0.145574 | 0.306823  | 0.311512 |
+| 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
