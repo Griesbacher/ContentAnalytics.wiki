@@ -11,13 +11,15 @@ Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html)
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
 
-Ergebnis ohne Normalisierung der Klassen:
+### Ergebnis ohne Normalisierung der Klassen:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 1000     | 0.237392    | 0.154598 | 0.347026  | 0.312999 |
 
-Ergebnisse mit Normalisierung der Klassen:
+\# Tweets = Anzahl Tweets in der Trainingsmenge
+
+### Ergebnisse mit Normalisierung der Klassen:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
