@@ -28,3 +28,9 @@ Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnis
 | 5000     | 0.224530    | 0.146955 | 0.314136  | 0.313282 |
 | 10000    | 0.221429    | 0.145574 | 0.306823  | 0.311512 |
 | 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
+
+--- index_60k_filtered_lemed_svm_5000_normcls.csv ---
+Overall      RMSE: 0.228749
+K(kind)      RMSE: 0.161180
+S(sentiment) RMSE: 0.316597
+W(when)      RMSE: 0.302065
