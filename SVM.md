@@ -28,6 +28,7 @@ Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnis
 | 5000     | 0.224530    | 0.146955 | 0.314136  | 0.313282 |
 | 10000    | 0.221429    | 0.145574 | 0.306823  | 0.311512 |
 | 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
+| 60000    | 0.207466    | 0.140300 | 0.288124  | 0.284021 | <- neu
 
 ### Ergebnisse mit Lemmatizing und Normalisierung der Klassen:
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
