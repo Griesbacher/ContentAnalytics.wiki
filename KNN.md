@@ -118,8 +118,6 @@ Zur Berechnung des Ergebnisses wurde der einfach Durchschnitt und der gewichtete
 | index_60k_filtered_stemed_weighted_avg_normed_9.csv | 0.184045 | 0.158032 | 0.219834 | 0.221751 |
 | index_60k_filtered_stemed_weighted_avg_normed_11.csv | 0.182425 | 0.156504 | 0.218237 | 0.219744 |
 | index_60k_filtered_stemed_weighted_avg_normed_13.csv | 0.181538 | 0.155644 | 0.217369 | 0.218704 |
-| index_60k_filtered_svm_2000_normcls.csv | 0.228181 | 0.151032 | 0.324437 | 0.308682 |
-| index_60k_filtered_svm_60000_normcls.csv | 0.207466 | 0.140300 | 0.288124 | 0.284021 |
 | index_60k_filtered_weighted_avg_1.csv | 0.251262 | 0.221247 | 0.296420 | 0.292235 |
 | index_60k_filtered_weighted_avg_3.csv | 0.201826 | 0.175504 | 0.239167 | 0.239573 |
 | index_60k_filtered_weighted_avg_5.csv | 0.191127 | 0.165698 | 0.227074 | 0.227519 |
