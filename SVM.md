@@ -11,6 +11,7 @@ Als Alternative besteht auch die Möglichkeit, für S und W jeweils eine svm zu 
 
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
+Jeweils nur eine SVM für alle S und alle W Klassen zu verwenden bringt einen signifikanten Vorteil für die S Klassen, aber einen kleinen Nachteil für die W Klassen.
 
 Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 
