@@ -4,20 +4,20 @@
     * Stemming
     * Lemmatizing
     * Stopword-Removal
-* Plan
     * Doppelte Buchstaben entfernen
     * Autocorrection
-    * Alternativer Tokenizer: http://www.nltk.org/api/nltk.tokenize.html#module-nltk.tokenize.casual
     * "Unbrauchbare" Tweets ausfiltern
+* Nicht brauchbar
+    * Alternativer Tokenizer: http://www.nltk.org/api/nltk.tokenize.html#module-nltk.tokenize.casual
 
 ## Features
 * Umgesetzt
     * Tweet
-* Plan
-    * Sentiment
     * Zeit
     * Wetterdaten extraktion z.B. 50°C -> hot
     * Synonyme für Wettertyp
+* Plan
+    * Sentiment
 
 # Klassifikatoren
 Allgemeines
