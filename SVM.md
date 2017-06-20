@@ -1,6 +1,7 @@
 ## Support Vector Machine
 
 Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html) als [Support Vector Maschine](https://de.wikipedia.org/wiki/Support_Vector_Machine) Implementierung genutzt. Pro Klasse wird dabei zunächst eine SVM mit den Beispieldaten trainiert. Für jede Klasse wird im Klassifikationsschritt dann durch die SVM entschieden, ob der Tweet die Klasse erhalten soll, oder nicht.
+Als Alternative besteht auch die Möglichkeit, für S und W jeweils eine svm zu nutzen.
 
 ## Verbesserungen
 * Statt nur binär anzugeben, ob die Klasse enthalten ist, könnte auch eine Wahrscheinlichtkeit angegeben werden. Die scykit-learn Implementierung unterstützt das im Prinzip; Wird dann aber tierisch langsam
@@ -11,7 +12,9 @@ Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html)
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
 
-### Ergebnis ohne Normalisierung der Klassen:
+Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
+
+### Ergebnis ohne Normalisierung oder Vorverarbeitung der Klassen:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
@@ -19,7 +22,7 @@ Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnis
 
 \# Tweets = Anzahl Tweets in der Trainingsmenge
 
-### Ergebnisse mit Normalisierung der Klassen:
+### Ergebnisse ohne Vorverarbeitung:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
@@ -30,13 +33,14 @@ Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnis
 | 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
 | 60000    | 0.207466    | 0.140300 | 0.288124  | 0.284021 | <- neu
 
-### Ergebnisse mit Normalisierung und Separaten SVMS für S und W Klassen:
+### Ergebnisse mit separaten SVMS für S und W Klassen:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 1000     | 0.217729    | 0.154622 | 0.274099  | 0.317597 |
+| 2000     | 0.216154    | 0.151092 | 0.274048  | 0.317569 |
 
-### Ergebnisse mit Lemmatizing und Normalisierung der Klassen:
+### Ergebnisse mit Lemmatizing:
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 5000     | 0.228749    | 0.161180 | 0.316597  | 0.302065 |
