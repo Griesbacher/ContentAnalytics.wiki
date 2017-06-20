@@ -75,6 +75,7 @@ Zur Berechnung des Ergebnisses wurde der einfach Durchschnitt und der gewichtete
 | index_60k_filtered_lemed_weighted_avg_normed_7.csv | 0.189652 | 0.162954 | 0.227254 | 0.227320 |
 | index_60k_filtered_lemed_weighted_avg_normed_9.csv | 0.187622 | 0.161194 | 0.224201 | 0.225700 |
 | index_60k_filtered_lemed_weighted_avg_normed_11.csv | 0.186248 | 0.159914 | 0.222753 | 0.224072 |
+| index_60k_filtered_lemed_weighted_avg_normed_11.weather_rated.csv | 0.186210 | 0.159903 | 0.222812 | 0.223841 |
 | index_60k_filtered_lemed_weighted_avg_normed_13.csv | 0.185400 | 0.159192 | 0.221816 | 0.222943 |
 | index_60k_filtered_spelled_lemed_avg_1.csv | 0.253177 | 0.220542 | 0.302110 | 0.296831 |
 | index_60k_filtered_spelled_lemed_avg_3.csv | 0.205160 | 0.177383 | 0.245024 | 0.243934 |
