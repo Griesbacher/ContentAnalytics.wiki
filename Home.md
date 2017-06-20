@@ -31,7 +31,9 @@ Allgemeines
 
 ## Naive Bayes
 * Positiver / negativer Termvector je Klasse
-* Klassen werden als binär betrachtet
+* Pro Klasse positive und negative Wahrscheinlichkeiten vergleichen und Klasse setzen, oder nicht setzen.
+* Klassen werden als binär betrachtet, bei Ein- und Ausgabe
+* Sehr schlechte Ergebnisse (kaum besser als raten!)
 
 ## [[SVM]]
 * jeweils eine Support Vector Machine pro Klasse
