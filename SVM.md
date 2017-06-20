@@ -11,7 +11,7 @@ Als Alternative besteht auch die Möglichkeit, für S und W jeweils eine svm zu 
 
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
-Jeweils nur eine SVM für alle S und alle W Klassen zu verwenden bringt einen signifikanten Vorteil für die S Klassen, aber einen kleinen Nachteil für die W Klassen.
+Jeweils nur eine SVM für alle S und alle W Klassen zu verwenden bringt nichts und produziert nur unbrauchbare Ergebnisse.
 
 Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 
@@ -38,10 +38,9 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
-| 1000     | 0.217729    | 0.154622 | 0.274099  | 0.317597 |
-| 2000     | 0.216154    | 0.151092 | 0.274048  | 0.317569 |
-| 5000     | 0.214502    | 0.146955 | 0.274084  | 0.318087 |
-| 10000    | 0.214066    | 0.145574 | 0.274389  | 0.318379 |
+| 1000     | 0.385084    | 0.154598 | 0.557173  | 0.641917 |
+| 2000     | 0.384248    | 0.151032 | 0.557274  | 0.641986 |
+| 5000     | 0.383486    | 0.146955 | 0.557226  | 0.642853 |
 
 ### Ergebnisse mit Lemmatizing:
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
