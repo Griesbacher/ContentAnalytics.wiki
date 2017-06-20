@@ -41,6 +41,7 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 | 1000     | 0.217729    | 0.154622 | 0.274099  | 0.317597 |
 | 2000     | 0.216154    | 0.151092 | 0.274048  | 0.317569 |
 | 5000     | 0.214502    | 0.146955 | 0.274084  | 0.318087 |
+| 10000    | 0.214066    | 0.145574 | 0.274389  | 0.318379 |
 
 ### Ergebnisse mit Lemmatizing:
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
