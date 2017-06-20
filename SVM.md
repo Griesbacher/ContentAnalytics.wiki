@@ -34,6 +34,12 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 | 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
 | 60000    | 0.207466    | 0.140300 | 0.288124  | 0.284021 | <- neu
 
+### Ergebnisse mit Probabilities:
+
+| # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
+|----------|-------------|----------|-----------|----------|
+| 1000 (nur 500 klassifiziert)    | 0.190423    | 0.144296 | 0.252711  | 0.244248 |
+
 ### Ergebnisse mit separaten SVMS für S und W Klassen:
 
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
