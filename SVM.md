@@ -40,6 +40,7 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 |----------|-------------|----------|-----------|----------|
 | 1000 (nur 500 klassifiziert)    | 0.190423    | 0.144296 | 0.252711  | 0.244248 |
 | 1000     | 0.189304    | 0.143077 | 0.251116  | 0.243773 |
+| 5000     | 0.181421    | 0.140569 | 0.237880  | 0.229457 |
 
 ### Ergebnisse mit separaten SVMS für S und W Klassen:
 
