@@ -1,4 +1,4 @@
-In Anlehunung zu einfacher SVM
+In Anlehnung zu einfachen SVM
 
 | File | Tweets | Gesamt RMSE | Kind | Sentiment | When |
 |------|--------|-------------|------|-----------|------|
