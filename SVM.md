@@ -5,9 +5,9 @@ Als Alternative besteht auch die Möglichkeit, für S und W jeweils eine svm zu 
 
 ## Verbesserungen
 * Statt nur binär anzugeben, ob die Klasse enthalten ist, könnte auch eine Wahrscheinlichtkeit angegeben werden. Die scykit-learn Implementierung unterstützt das im Prinzip; Wird dann aber tierisch langsam
-* Es wird eine SVM für jede Klasse angelegt. Das funktioniert für die K-Klassen gut, für S und W aber nicht. Jeweils nur einen Klassifikator für S und für W zu haben, könnte die Ergebnisse erheblich verbessern **(erledigt)**
-* Bisher wurde noch nicht mit den vorverarbeiteten Daten getestet. Lemmatizing, Autokorrektur etc. werden sich wahrscheinlich positiv auf das Ergebnis auswirken **(erledigt)**
-* Braucht im Moment *unglaublich viel RAM*. Vielleicht kan man das ändern
+* Es wird eine SVM für jede Klasse angelegt. Das funktioniert für die K-Klassen gut, für S und W aber nicht. Jeweils nur einen Klassifikator für S und für W zu haben, könnte die Ergebnisse erheblich verbessern **(erledigt, bringt nichts)**
+* Bisher wurde noch nicht mit den vorverarbeiteten Daten getestet. Lemmatizing, Autokorrektur etc. werden sich wahrscheinlich positiv auf das Ergebnis auswirken **(erledigt, kaum Verbesserung)**
+* Braucht im Moment *unglaublich viel RAM*. Vielleicht kann man das ändern. **(Temporäre Lösung: dicken Server verwenden.)**
 
 ## Ergebnisse
 Je mehr Tweets zum Trainieren verwendet werden, desto besser werden die Ergebnisse. Am besten funktioniert die Klassifikation der K-Klassen. Das Normalisieren der Klassen bringt nur einen kleinen Vorteil beim Sentiment.
@@ -36,12 +36,16 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 
 ### Ergebnisse mit Probabilities:
 
+Hier wurden die Klassen nicht binär ausgegeben, sondern jeweils die Wahscheinlichkeiten für das auftreten der Klassen angegeben.
+
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 1000 (nur 500 klassifiziert)    | 0.190423    | 0.144296 | 0.252711  | 0.244248 |
 | 1000     | 0.189304    | 0.143077 | 0.251116  | 0.243773 |
 | 5000     | 0.181421    | 0.140569 | 0.237880  | 0.229457 |
 | 10000    | 0.179589    | 0.139856 | 0.233463  | 0.228107 |
+
+Für 1000 Tweets war die Ausführungszeit auf dem Server < 1h, für 5000 > 5h und für 10000 wesentlich > 10h (wahrscheinlich eher > 15h).
 
 ### Ergebnisse mit separaten SVMS für S und W Klassen:
 
