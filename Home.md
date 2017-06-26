@@ -50,7 +50,9 @@ Allgemeines
 * zunächst mit Beispieldaten trainieren
 * funktioniert am besten für die K-Klassen
 
-## [[Ridge Regression]] / gradient boosting machine ([[GB]])
+## [[Ridge Regression]]
+
+## [[GB]]
 
 
 # Bewertungsverfahren
