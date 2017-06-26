@@ -2,11 +2,17 @@
 ## Vorverabeitung
 * Umgesetzt
     * Stemming
+        * Stemming wurde mit Hilfe von NLTK realisiert, führt jedoch nur mangelhafte Ergebnissen
     * Lemmatizing
+        * Lemming wurde mit einer leicht angepassten Technik, ebenso mittels NLTK realisiert und liefert sehr gute Resultate
     * Stopword-Removal
+        * Wurde ebenso mit der NLTK Stopword liste realisiert
     * Doppelte Buchstaben entfernen
+        * Dies wurde durch Regex filter umgesetzt, so dass mehrere Buchstaben zu einem oder zwei werden, dies ist mit in der Autokorrektur enthalten
     * Autocorrection
+        * Hier wird primär mit der Wortbibliothek enchant gearbeitet. Ist ein Wort unbekannt, werden alle mehrfachen Buchstaben zu einem bzw. zu zwei reduziert. Anschließend werden beide Ergebnisse erneut geprüft, falls noch kein Treffer vorliegt, werden nun zu beiden Wörtern Vorschläge eingeholt und jener gewählt der die geringst Levenshtein Entfernung hat
     * "Unbrauchbare" Tweets ausfiltern
+        * Als unbrauchbar werden Tweets gekennzeichnet die in den Feldern k7, s1 oder w3 einen Wert größer 0.7 haben. Bei der Testmenge sind dies ca. 17.000 Tweets
 * Nicht brauchbar
     * Alternativer Tokenizer: http://www.nltk.org/api/nltk.tokenize.html#module-nltk.tokenize.casual
 
