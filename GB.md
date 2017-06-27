@@ -5,6 +5,7 @@ Jedes Feature wurde einzeln betrachtet
 * binary: Es wurde nur eine binäre Einstufung vorgenommen
 * binary_weighted: Es wurden zusätzlich Gewichte verwendet, basieren auf den realen Werten
 * percent_weighted: Probabilistische gewichtete Ergebnisse wurde berechnet
+* multi_class: Es wird ein Modell für je s und w verwendet.
 
 -> percent_weighted bislang am besten
 
