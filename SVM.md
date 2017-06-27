@@ -55,6 +55,12 @@ Für 1000 Tweets war die Ausführungszeit auf dem Server < 1h, für 5000 > 5h un
 | 2000     | 0.384248    | 0.151032 | 0.557274  | 0.641986 |
 | 5000     | 0.383486    | 0.146955 | 0.557226  | 0.642853 |
 
+### Ergebnisse mit separaten SVMS für S und W Klassen mit mehreren Klassen gefittet:
+
+| # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
+|----------|-------------|----------|-----------|----------|
+| 1000     | 0.246100    | 0.154424 | 0.373127  | 0.316127 |
+
 ### Ergebnisse mit Lemmatizing:
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
