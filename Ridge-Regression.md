@@ -11,6 +11,7 @@ Es wurden für folgende scikit-learn Bibliotheken für die Ridge Regression Impl
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 1000     | 0.235040    | 0.152526 | 0.344202  | 0.310045 |
+| 5000     | 0.225143    | 0.145000 | 0.324368  | 0.306227 |
 
 ## RidgeClassifierCV 
 
@@ -18,6 +19,7 @@ Es wurden für folgende scikit-learn Bibliotheken für die Ridge Regression Impl
 |----------|-------------|----------|-----------|----------|
 | 1000     | 0.227515    | 0.153039 | 0.326880  | 0.298640 |
 | 2000     | 0.220596    | 0.148589 | 0.314031  | 0.293105 |
+| 5000     | 0.214322    | 0.142576 | 0.304506  | 0.288908 |
 
 ### Mit Normalisierung
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
@@ -39,6 +41,7 @@ Es wurden für folgende scikit-learn Bibliotheken für die Ridge Regression Impl
 | 2000     | (4.3, 4.5, 4.7, 5.0)  | 0.221056   | 0.147024 | 0.316168  | 0.295263 |
 | 2000     | (5.0, 5.3, 5.5, 5.7, 6.0) | 0.220642   | 0.147199 | 0.315285  | 0.294257 |
 | 2000     | (6.0, 7.0, 8.0, 9.0, 10.0) | 0.220359   | 0.148025 | 0.314031  | 0.293105 |
+| 5000     | (2.7, 3.0, 3.5, 3.7, 4.0) | 0.214322 | 0.142576 | 0.304506 |  0.288908 |
 
 ## KernelRidge
 Die Ergebnisse der KernelRidge Implementierung fielen deutlich schlechter aus als bei den anderen Verfahren. 
