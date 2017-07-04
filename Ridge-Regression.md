@@ -20,6 +20,7 @@ Es wurden für folgende scikit-learn Bibliotheken für die Ridge Regression Impl
 | 1000     | 0.227515    | 0.153039 | 0.326880  | 0.298640 |
 | 2000     | 0.220596    | 0.148589 | 0.314031  | 0.293105 |
 | 5000     | 0.214322    | 0.142576 | 0.304506  | 0.288908 |
+| 20000    | 0.206788    | 0.137071 | 0.291967 | 0.282054 |
 
 ### Mit Normalisierung
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
