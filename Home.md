@@ -2,7 +2,7 @@
 ## Vorverabeitung
 * Umgesetzt
     * Stemming
-        * Stemming wurde mit Hilfe von NLTK realisiert, führt jedoch nur mangelhafte Ergebnissen
+        * Stemming wurde mit Hilfe von NLTK realisiert, führt jedoch nur zu mangelhaften Ergebnissen
     * Lemmatizing
         * Lemming wurde mit einer leicht angepassten Technik, ebenso mittels NLTK realisiert und liefert sehr gute Resultate
     * Stopword-Removal
