@@ -4,7 +4,7 @@ Es wird die Bibliothek [scykit-learn](http://scikit-learn.org/stable/index.html)
 Als Alternative besteht auch die Möglichkeit, für S und W jeweils eine svm zu nutzen.
 
 ## Verbesserungen
-* Statt nur binär anzugeben, ob die Klasse enthalten ist, könnte auch eine Wahrscheinlichtkeit angegeben werden. Die scykit-learn Implementierung unterstützt das im Prinzip; Wird dann aber tierisch langsam
+* Statt nur binär anzugeben, ob die Klasse enthalten ist, könnte auch eine Wahrscheinlichtkeit angegeben werden. Die scykit-learn Implementierung unterstützt das im Prinzip; Wird dann aber tierisch langsam **(erledigt)**
 * Es wird eine SVM für jede Klasse angelegt. Das funktioniert für die K-Klassen gut, für S und W aber nicht. Jeweils nur einen Klassifikator für S und für W zu haben, könnte die Ergebnisse erheblich verbessern **(erledigt, bringt nichts)**
 * Bisher wurde noch nicht mit den vorverarbeiteten Daten getestet. Lemmatizing, Autokorrektur etc. werden sich wahrscheinlich positiv auf das Ergebnis auswirken **(erledigt, kaum Verbesserung)**
 * Braucht im Moment *unglaublich viel RAM*. Vielleicht kann man das ändern. **(Temporäre Lösung: dicken Server verwenden.)**
@@ -25,6 +25,13 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 
 ### Ergebnisse ohne Vorverarbeitung:
 
+| File | Gesamt RMSE | Kind | Sentiment | When | s1 | s2 | s3 | s4 | s5 | w1 | w2 | w3 | w4 | k1 | k2 | k3 | k4 | k5 | k6 | k7 | k8 | k9 | k10 | k11 | k12 | k13 | k14 | k15 |
+|------|------------|------|-----------|------|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
+| index_60k_filtered_svm_1000_normcls.csv | 0.234081 | 0.154598 | 0.336055 | 0.312999 | 0.128287 | 0.403674 | 0.387069 | 0.351098 | 0.334908 | 0.441779 | 0.254210 | 0.307037 | 0.194452 | 0.101347 | 0.178795 | 0.064890 | 0.215843 | 0.136944 | 0.035179 | 0.334582 | 0.044809 | 0.173172 | 0.161613 | 0.095700 | 0.136558 | 0.153013 | 0.078163 | 0.134505 |
+| index_60k_filtered_svm_2000_normcls.csv | 0.230057 | 0.151032 | 0.324437 | 0.316928 | 0.132075 | 0.385738 | 0.363768 | 0.344268 | 0.330472 | 0.441589 | 0.257617 | 0.318461 | 0.197456 | 0.097300 | 0.172432 | 0.064371 | 0.211797 | 0.124318 | 0.028502 | 0.323135 | 0.045426 | 0.178118 | 0.148897 | 0.092444 | 0.139825 | 0.157345 | 0.077111 | 0.136073 |
+| index_60k_filtered_svm_10000_normcls.csv | 0.221429 | 0.145574 | 0.306823 | 0.311512 | 0.129822 | 0.359634 | 0.343850 | 0.328407 | 0.313732 | 0.427527 | 0.258208 | 0.313844 | 0.200523 | 0.088982 | 0.176388 | 0.064334 | 0.208360 | 0.120596 | 0.028582 | 0.296503 | 0.043978 | 0.183210 | 0.140938 | 0.084988 | 0.132688 | 0.165571 | 0.054252 | 0.132169 |
+| index_60k_filtered_svm_20000_normcls.csv | 0.217452 | 0.144079 | 0.299260 | 0.306466 | 0.132014 | 0.348795 | 0.336299 | 0.319572 | 0.305736 | 0.417750 | 0.252999 | 0.310448 | 0.201951 | 0.084014 | 0.173223 | 0.064682 | 0.204937 | 0.118520 | 0.030014 | 0.288731 | 0.044788 | 0.186274 | 0.139749 | 0.086455 | 0.135556 | 0.168664 | 0.052268 | 0.128672 |
+
 | # Tweets | Gesamt RMSE | Kind     | Sentiment | When     |
 |----------|-------------|----------|-----------|----------|
 | 1000     | 0.234081    | 0.154598 | 0.336055  | 0.312999 |
@@ -32,7 +39,7 @@ Alle Ergebnisse wurden mit Normalisierung angegeben, außer die ersten.
 | 5000     | 0.224530    | 0.146955 | 0.314136  | 0.313282 |
 | 10000    | 0.221429    | 0.145574 | 0.306823  | 0.311512 |
 | 20000    | 0.217452    | 0.144079 | 0.299260  | 0.306466 |
-| 60000    | 0.207466    | 0.140300 | 0.288124  | 0.284021 | <- neu
+| 60000    | 0.207466    | 0.140300 | 0.288124  | 0.284021 |
 
 ### Ergebnisse mit Probabilities:
 
