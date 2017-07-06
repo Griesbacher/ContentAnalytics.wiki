@@ -65,19 +65,19 @@ Allgemeines
 | Key | Value | File |
 | --- | ----- | ---- |
 | k1 | 0.0622081301959 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k2 | 0.135231216279 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k3 | 0.0523489639573 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k2 | 0.135013553154 | index_60k_filtered_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
+| k3 | 0.0523166765911 | index_60k_filtered_spelled_lemed_gb_45000_weatherfilterd_percent_weighted_normalized.csv |
 | k4 | 0.154379789449 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
 | k5 | 0.0647226192378 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k6 | 0.0202389633478 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k6 | 0.0191941214749 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k7 | 0.245919014825 | index_60k_filtered_stopped_spelled_lemed_gb_1000_percent_weighted_normalized.csv |
-| k8 | 0.0400120941878 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k8 | 0.0395491406067 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k9 | 0.145068268978 | index_60k_filtered_stopped_spelled_knn_avg_13.csv |
 | k10 | 0.105503641862 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k11 | 0.0691142640894 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k12 | 0.103038180237 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k11 | 0.0669869170227 | index_60k_filtered_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
+| k12 | 0.102325122839 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k13 | 0.131573610643 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k14 | 0.0428258911102 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k14 | 0.0418868267377 | index_60k_filtered_stopped_spelled_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k15 | 0.0717571704421 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
 | s1 | 0.113298564533 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
 | s2 | 0.253939345132 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
@@ -88,3 +88,4 @@ Allgemeines
 | w2 | 0.182719331986 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w3 | 0.227619479853 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w4 | 0.151652441093 | index_60k_filtered_certain_knn_weighted_avg_normed_13.csv |
+
