@@ -6,6 +6,8 @@ Jedes Feature wurde einzeln betrachtet
 * binary_weighted: Es wurden zusätzlich Gewichte verwendet, basieren auf den realen Werten
 * percent_weighted: Probabilistische gewichtete Ergebnisse wurde berechnet
 * multi_class: Es wird ein Modell für je s und w verwendet.
+* tfidf: Feature ist TfIdf
+* prelearned: Ergebnisse aus KNN wurden weiterverwertet
 
 -> percent_weighted bislang am besten
 
@@ -31,6 +33,9 @@ Der Speicherverbrauch konnte auch reduziert werden, in dem jedes Feature einzeln
 | index_60k_filtered_stopped_spelled_lemed_gb_percent_weighted_normalized.csv | 0.185627 | 0.127527 | 0.258877 | 0.248969 | 0.129021 | 0.309075 | 0.277186 | 0.276671 | 0.263694 | 0.325773 | 0.210286 | 0.255643 | 0.179559 | 0.093315 | 0.149082 | 0.064309 | 0.181293 | 0.105228 | 0.038348 | 0.245919 | 0.043770 | 0.168447 | 0.120596 | 0.092581 | 0.115900 | 0.142762 | 0.050445 | 0.115005 |
 | index_60k_filtered_gb_1000_percent_weighted_multi_class_normalized.csv | 0.179468 | 0.127319 | 0.247560 | 0.236344 | 0.114780 | 0.296084 | 0.259253 | 0.279759 | 0.245178 | 0.312990 | 0.198688 | 0.239425 | 0.169323 | 0.089160 | 0.147621 | 0.063781 | 0.177698 | 0.102384 | 0.045771 | 0.250784 | 0.058634 | 0.166661 | 0.115695 | 0.087735 | 0.117268 | 0.147168 | 0.057878 | 0.106010 |
 | index_60k_filtered_gb_1000_percent_weighted_multi_class_tense_sentiment_normalized.csv | 0.176532 | 0.127449 | 0.237385 | 0.235858 | 0.114025 | 0.275842 | 0.250347 | 0.264304 | 0.245229 | 0.312438 | 0.198368 | 0.238932 | 0.168699 | 0.087029 | 0.151158 | 0.063778 | 0.178471 | 0.101660 | 0.046298 | 0.250667 | 0.058443 | 0.165596 | 0.118195 | 0.087665 | 0.116539 | 0.146137 | 0.057907 | 0.105888 |
+| index_60k_filtered_gb_1000_percent_weighted_tfidf_normalized.csv | 0.251577 | 0.238093 | 0.273076 | 0.271938 | 0.128410 | 0.322107 | 0.283218 | 0.324970 | 0.258445 | 0.380082 | 0.225954 | 0.256230 | 0.186091 | 0.150224 | 0.274806 | 0.087321 | 0.283430 | 0.186041 | 0.062270 | 0.378085 | 0.087858 | 0.217484 | 0.306662 | 0.213071 | 0.312432 | 0.328157 | 0.183132 | 0.222590 |
+| index_60k_filtered_gb_only_prelearned_1000_index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv_weatherfilterd_percent_weighted_normalized.csv | 0.219030 | 0.171918 | 0.270164 | 0.292871 | 0.128232 | 0.327087 | 0.271765 | 0.290919 | 0.288139 | 0.423425 | 0.234351 | 0.275181 | 0.182100 | 0.123201 | 0.200931 | 0.065503 | 0.208913 | 0.145990 | 0.035177 | 0.314190 | 0.044806 | 0.170894 | 0.212579 | 0.156195 | 0.187672 | 0.220501 | 0.079103 | 0.166392 |
+| index_60k_filtered_gb_prelearned_2000_index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv_weatherfilterd_percent_weighted_normalized.csv | 0.187941 | 0.135120 | 0.245091 | 0.261495 | 0.128253 | 0.293697 | 0.249366 | 0.269397 | 0.250763 | 0.364637 | 0.210633 | 0.256529 | 0.174315 | 0.104390 | 0.162427 | 0.064065 | 0.185019 | 0.113398 | 0.040604 | 0.253660 | 0.058590 | 0.169092 | 0.137427 | 0.102816 | 0.128467 | 0.155311 | 0.064685 | 0.114470 |
 
 
 
