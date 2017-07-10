@@ -61,7 +61,6 @@ Allgemeines
 
 # Ergebnisse
 ## Top Ergebnisse je Klasse
-
 | Key | Value | File |
 | --- | ----- | ---- |
 | k1 | 0.0622081301959 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
@@ -79,13 +78,12 @@ Allgemeines
 | k13 | 0.131573610643 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
 | k14 | 0.0418868267377 | index_60k_filtered_stopped_spelled_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k15 | 0.0717571704421 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| s1 | 0.113298564533 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
+| s1 | 0.111947850854 | index_60k_filtered_spelled_lemed_gb_20000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
 | s2 | 0.253939345132 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
 | s3 | 0.219171091776 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
-| s4 | 0.25167146579 | index_60k_filtered_spelled_lemed_knn_weighted_avg_normed_13.csv |
+| s4 | 0.248078508333 | index_60k_filtered_spelled_lemed_gb_20000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
 | s5 | 0.2119527528 | index_60k_filtered_spelled_lemed_knn_weighted_avg_normed_13.csv |
 | w1 | 0.28727253927 | index_60k_filtered_knn_weighted_avg_13.csv |
 | w2 | 0.182719331986 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w3 | 0.227619479853 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w4 | 0.151652441093 | index_60k_filtered_certain_knn_weighted_avg_normed_13.csv |
-
