@@ -87,3 +87,5 @@ Allgemeines
 | w2 | 0.182719331986 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w3 | 0.227619479853 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w4 | 0.151652441093 | index_60k_filtered_certain_knn_weighted_avg_normed_13.csv |
+
+Gesamt bester RMSE: 0.159257
