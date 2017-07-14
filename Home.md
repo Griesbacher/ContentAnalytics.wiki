@@ -63,22 +63,22 @@ Allgemeines
 ## Top Ergebnisse je Klasse
 | Key | Value | File |
 | --- | ----- | ---- |
-| k1 | 0.0622081301959 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
+| k1 | 0.0618298833498 | index_all_filtered_ngrammed4_gb_58045_percent_weighted_normalized.csv |
 | k2 | 0.135013553154 | index_60k_filtered_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k3 | 0.0523166765911 | index_60k_filtered_spelled_lemed_gb_45000_weatherfilterd_percent_weighted_normalized.csv |
 | k4 | 0.154379789449 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
 | k5 | 0.0647226192378 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
 | k6 | 0.0191941214749 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
-| k7 | 0.245919014825 | index_60k_filtered_stopped_spelled_lemed_gb_1000_percent_weighted_normalized.csv |
+| k7 | 0.2317469249 | index_all_filtered_ngrammed4_gb_25000_percent_weighted_normalized.csv |
 | k8 | 0.0395491406067 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
 | k9 | 0.145068268978 | index_60k_filtered_stopped_spelled_knn_avg_13.csv |
-| k10 | 0.105388503864 | index_60k_filtered_spelled_lemed_gb_25000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
-| k11 | 0.0669869170227 | index_60k_filtered_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
-| k12 | 0.102325122839 | index_60k_filtered_stopped_spelled_lemed_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
+| k10 | 0.103619459436 | index_all_filtered_ngrammed4_gb_25000_percent_weighted_normalized.csv |
+| k11 | 0.0646464347214 | index_all_filtered_ngrammed4_gb_58045_percent_weighted_normalized.csv |
+| k12 | 0.100140980261 | index_all_filtered_ngrammed4_gb_58045_percent_weighted_normalized.csv |
 | k13 | 0.131573610643 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| k14 | 0.0418868267377 | index_60k_filtered_stopped_spelled_gb_58045_weatherfilterd_percent_weighted_normalized.csv |
+| k14 | 0.0413324581056 | index_all_filtered_ngrammed4_gb_58045_percent_weighted_normalized.csv |
 | k15 | 0.0717571704421 | index_60k_filtered_certain_spelled_lemed_gb_60000_percent_weighted_normalized.csv |
-| s1 | 0.111891062734 | index_60k_filtered_spelled_lemed_gb_25000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
+| s1 | 0.111738147999 | index_60k_filtered_spelled_lemed_gb_30000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
 | s2 | 0.253939345132 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
 | s3 | 0.219171091776 | index_60k_filtered_spelled_lemed_knn_weighted_avg_13.csv |
 | s4 | 0.247857696617 | index_60k_filtered_spelled_lemed_gb_25000_percent_weighted_multi_class_tense_sentiment_normalized.csv |
@@ -88,4 +88,4 @@ Allgemeines
 | w3 | 0.227619479853 | index_60k_filtered_knn_weighted_avg_normed_13.csv |
 | w4 | 0.151652441093 | index_60k_filtered_certain_knn_weighted_avg_normed_13.csv |
 
-Gesamt bester RMSE: 0.159257
+Gesamt bester RMSE: 0.158205
